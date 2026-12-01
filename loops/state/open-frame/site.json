@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-01",
+    "score": 83,
+    "fixes": [
+      "Each page has its own title",
+      "Fast pages",
+      "Events in code (schema)",
+      "Image descriptions (alt text)",
+      "One main heading per page"
+    ]
+  }
+]

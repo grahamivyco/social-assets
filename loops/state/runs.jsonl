@@ -294,3 +294,6 @@
 {"at":"2026-11-30T16:51:20.785Z","loop":"magnet","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"fetch failed"}
 {"at":"2026-11-30T17:20:25.694Z","loop":"proposal","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"fetch failed"}
 {"at":"2026-11-30T17:30:31.891Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-01T07:23:13.380Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
+{"at":"2026-12-01T08:02:42.729Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":3,"cards":0,"note":"2 skipped as sensitive, 0 failed the check, 0 sent today"}
+{"at":"2026-12-01T08:03:30.717Z","loop":"site","client":"open-frame","status":"ok","made":4,"kept":4,"cards":4,"note":"score 83, 0 new problems"}
