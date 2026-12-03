@@ -315,3 +315,7 @@
 {"at":"2026-12-02T02:03:42.347Z","loop":"proposal","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"fetch failed"}
 {"at":"2026-12-02T06:21:40.311Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":4,"cards":0,"note":"1 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2026-12-02T09:01:07.786Z","loop":"spotlight","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"dunordspirits"}
+{"at":"2026-12-02T12:14:06.049Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-02T22:59:15.792Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
+{"at":"2026-12-03T00:04:48.001Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
+{"at":"2026-12-03T07:51:28.743Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":5,"cards":0,"note":"0 skipped as sensitive, 0 failed the check, 0 sent today"}
