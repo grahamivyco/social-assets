@@ -322,3 +322,5 @@
 {"at":"2026-12-03T15:03:13.569Z","loop":"directories","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-03T15:59:56.773Z","loop":"gbp","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-03T16:54:25.720Z","loop":"directories","client":"open-frame","status":"ok","made":2,"kept":2,"cards":2,"note":"apple-business, linkedin-page"}
+{"at":"2026-12-03T17:05:56.969Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-03T20:17:00.384Z","loop":"gbp","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":""}
