@@ -1,4 +1,6 @@
 {
   "google-business": "card",
-  "bing-places": "card"
+  "bing-places": "card",
+  "apple-business": "card",
+  "linkedin-page": "card"
 }
