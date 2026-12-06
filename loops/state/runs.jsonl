@@ -329,3 +329,4 @@
 {"at":"2026-12-04T11:08:29.065Z","loop":"templates","client":"open-frame","status":"ok","made":1,"kept":0,"cards":0,"note":""}
 {"at":"2026-12-04T12:15:01.741Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-04T13:52:07.923Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-06T13:17:34.709Z","loop":"proposal","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"The operation was aborted due to timeout"}
