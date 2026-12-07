@@ -330,3 +330,5 @@
 {"at":"2026-12-04T12:15:01.741Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-04T13:52:07.923Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
 {"at":"2026-12-06T13:17:34.709Z","loop":"proposal","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"The operation was aborted due to timeout"}
+{"at":"2026-12-07T06:28:16.315Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":4,"cards":0,"note":"1 skipped as sensitive, 0 failed the check, 0 sent today"}
+{"at":"2026-12-07T09:21:00.524Z","loop":"leads","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"comments 0, key 0, leads 0, consults 0, won 0; drafts/day 5 -> 5"}
