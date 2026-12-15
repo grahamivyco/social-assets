@@ -337,3 +337,5 @@
 {"at":"2026-12-09T15:57:48.194Z","loop":"spotlight","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"element.gym"}
 {"at":"2026-12-14T13:42:22.147Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":5,"cards":0,"note":"0 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2026-12-14T13:42:36.725Z","loop":"leads","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"comments 0, key 0, leads 0, consults 0, won 0; drafts/day 5 -> 5"}
+{"at":"2026-12-14T13:43:04.188Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-15T06:21:23.578Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":5,"cards":0,"note":"0 skipped as sensitive, 0 failed the check, 0 sent today"}
