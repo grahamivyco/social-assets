@@ -351,3 +351,5 @@
 {"at":"2026-12-17T23:32:34.424Z","loop":"magnet","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
 {"at":"2026-12-18T06:20:56.756Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":3,"cards":0,"note":"2 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2026-12-18T09:00:14.789Z","loop":"templates","client":"open-frame","status":"ok","made":1,"kept":0,"cards":0,"note":""}
+{"at":"2026-12-18T11:00:17.988Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-19T07:12:09.153Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
