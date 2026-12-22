@@ -357,3 +357,6 @@
 {"at":"2026-12-21T06:26:00.409Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
 {"at":"2026-12-21T06:48:46.453Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":5,"cards":0,"note":"0 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2026-12-21T07:00:26.888Z","loop":"leads","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"comments 0, key 0, leads 0, consults 0, won 0; drafts/day 5 -> 5"}
+{"at":"2026-12-21T11:00:26.106Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-22T04:52:36.062Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"The operation was aborted due to timeout"}
+{"at":"2026-12-22T08:03:28.217Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":4,"cards":0,"note":"1 skipped as sensitive, 0 failed the check, 0 sent today"}
