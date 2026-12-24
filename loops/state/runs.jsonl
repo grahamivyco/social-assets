@@ -366,3 +366,5 @@
 {"at":"2026-12-23T11:22:21.873Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
 {"at":"2026-12-23T12:06:12.036Z","loop":"spotlight","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-23T13:09:30.085Z","loop":"spotlight","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"imprints_media"}
+{"at":"2026-12-23T23:54:52.605Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
+{"at":"2026-12-24T06:21:50.930Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":3,"cards":0,"note":"2 skipped as sensitive, 0 failed the check, 0 sent today"}
