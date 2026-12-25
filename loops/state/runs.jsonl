@@ -369,3 +369,6 @@
 {"at":"2026-12-23T23:54:52.605Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
 {"at":"2026-12-24T06:21:50.930Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":3,"cards":0,"note":"2 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2026-12-24T09:01:21.631Z","loop":"gbp","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":""}
+{"at":"2026-12-24T11:00:50.692Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-24T14:44:43.812Z","loop":"reel-ask","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"Hub: Hub busy, try again"}
+{"at":"2026-12-25T08:00:00.802Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
