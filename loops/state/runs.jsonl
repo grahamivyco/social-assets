@@ -378,3 +378,6 @@
 {"at":"2026-12-25T11:40:28.566Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
 {"at":"2026-12-28T08:58:46.061Z","loop":"engage","client":"","status":"fail","made":0,"kept":0,"cards":0,"note":"LM Studio took over 8 min"}
 {"at":"2026-12-28T08:59:03.143Z","loop":"leads","client":"open-frame","status":"ok","made":1,"kept":1,"cards":1,"note":"comments 0, key 0, leads 0, consults 0, won 0; drafts/day 5 -> 5"}
+{"at":"2026-12-28T10:18:30.333Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":4,"cards":0,"note":"1 skipped as sensitive, 0 failed the check, 0 sent today"}
+{"at":"2026-12-28T11:37:29.058Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
+{"at":"2026-12-29T08:24:23.130Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":3,"cards":0,"note":"2 skipped as sensitive, 0 failed the check, 0 sent today"}
