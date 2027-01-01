@@ -9,5 +9,15 @@
       "Image descriptions (alt text)",
       "One main heading per page"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "score": 86,
+    "fixes": [
+      "Each page has its own title",
+      "Events in code (schema)",
+      "Image descriptions (alt text)",
+      "One main heading per page"
+    ]
   }
 ]
