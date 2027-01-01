@@ -390,3 +390,4 @@
 {"at":"2026-12-31T12:27:39.456Z","loop":"key","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"0 touches from 0 key accounts this week"}
 {"at":"2027-01-01T06:21:32.232Z","loop":"engage","client":"open-frame","status":"ok","made":5,"kept":5,"cards":0,"note":"0 skipped as sensitive, 0 failed the check, 0 sent today"}
 {"at":"2027-01-01T08:00:27.155Z","loop":"site","client":"open-frame","status":"ok","made":4,"kept":4,"cards":4,"note":"score 86, 0 new problems"}
+{"at":"2027-01-01T09:00:18.934Z","loop":"templates","client":"open-frame","status":"ok","made":0,"kept":0,"cards":0,"note":"no new top post yet"}
